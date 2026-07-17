@@ -6,7 +6,7 @@ alias ls='ls --color=tty -Fh'
 source /usr/share/doc/fzf/examples/key-bindings.zsh
 
 function rgl() {
-    rg $* --color always | less -R
+    rg $* --heading --line-number --color always | less -R
 }
 
 export EDITOR="vim"
